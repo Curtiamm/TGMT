@@ -1,0 +1,20 @@
+THƯ MỤC CHỨA ẢNH GỐC CẦN NHẬN DIỆN (INPUT)
+=============================================
+
+Bạn hãy copy hoặc thả bất kỳ ảnh nào bạn muốn nhận diện vào thư mục này:
+- Định dạng hỗ trợ: .jpg, .jpeg, .png, .webp, .bmp
+- Không giới hạn độ phân giải hoặc số lượng ảnh.
+
+CÁCH CHẠY:
+- Để chạy TOÀN BỘ ảnh trong thư mục này: Nhấp đúp chuột vào file `run_all.bat` (hoặc `run.bat` chọn phím 1).
+- Để chạy RIÊNG 1 ảnh cụ thể: Nhấp đúp chuột vào file `run_single.bat` (hoặc `run.bat` chọn phím 2).
+
+KẾT QUẢ ĐẦU RA (OUTPUT):
+- Kết quả trung gian của 5 bước:
+  + Bước 1: output/step1_color_filter/
+  + Bước 2: output/step2_shape_detection/
+  + Bước 3: output/step3_roi_crops/
+  + Bước 4: output/step4_feature_extraction/
+  + Bước 5: output/step5_classification/
+- ẢNH KẾT QUẢ SAU CÙNG Ở 1 NƠI DUY NHẤT:
+  + output/final_results/
